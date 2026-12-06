@@ -54,7 +54,7 @@ fastapi==0.162.7
     # via swift-vo (pyproject.toml)
 fastapi-cli==0.0.34
     # via fastapi
-filelock==4.2.10
+filelock==4.3.0
     # via
     #   python-discovery
     #   virtualenv
